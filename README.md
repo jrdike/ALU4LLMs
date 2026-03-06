@@ -1,3 +1,13 @@
+# Clarifications
+The jupyter notebooks are the runnable aspects of the program.
+This was more of a research project, investigating how an ALU implementation could function within an LLM.
+Research paper is included in this repo (CS_7650_Final_Report_Group_Y), and explains design decisions formally.
+Contributions include:
+ModelGen (including model-generator and data)
+GPT-2 Training
+Portions of the paper (I forget which specifically, all team members contributed about equally to the final paper.)
+
+
 # Introduction
 Despite significant advancements, Large Language
 Models (LLMs) still exhibit limitations in their
